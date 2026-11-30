@@ -2,7 +2,7 @@
 
 #### Featured
 
-- [**`PowerDarwin`**](https://github.com/nyg/PowerDarwin) — *Darwin 9.8 for PowerPC Macs: the open core of Mac OS X 10.5.8 Leopard, built from Apple&#x27;s published sources with every change documented.*
+- [**`PowerDarwin`**](https://github.com/nyg/PowerDarwin) <sup>1☆</sup> — *A bootable Darwin 9.8 for PowerPC Macs.*
 - [**`wiktionary-to-kindle`**](https://github.com/nyg/wiktionary-to-kindle) <sup>50☆</sup> — *Builds Kindle dictionaries from Wiktionary, for any language pair. Desktop app and CLI.*
 - [**`jmxsh`**](https://github.com/nyg/jmxsh) — *Command-line shell for Java MBeans over JMX. Maintained successor to JMXTerm, on Homebrew and apt.*
 - [**`repo-rewind`**](https://github.com/nyg/repo-rewind) — *Rank your GitHub repositories by recent activity and travel back in time.*
@@ -16,7 +16,7 @@
 
 #### Finance & crypto
 
-- [**`saxo-dashboard`**](https://github.com/nyg/saxo-dashboard) — *Saxo Bank portfolio and margin dashboard that keeps its OpenAPI login alive.*
+- Error: no repo found with information: saxo-dashboard
 - [**`crypto-tools`**](https://github.com/nyg/crypto-tools) <sup>2☆</sup> — *Desktop app for Kraken, Binance and Bybit: ledger, balances, staking and portfolios.*
 - [**`libdegiro`**](https://github.com/nyg/libdegiro) <sup>1☆</sup> — *TypeScript library that parses DEGIRO Account.csv exports, plus a browser-only account dashboard.*
 - [**`yield-borg`**](https://github.com/nyg/yield-borg) — *Historical charts of the yields available on the SwissBorg platform.*
@@ -58,6 +58,10 @@
     <td align="right"><a href="https://github.com/debba/gitdeck/pull/40" title="fix: keep footer at the bottom of the viewport on short pages">#40</a> <a href="https://github.com/debba/gitdeck/pull/41" title="fix: clearer Board errors for token problems">#41</a> <a href="https://github.com/debba/gitdeck/pull/42" title="feat: add board filter to the Issues page">#42</a> </td>
   </tr>
   <tr>
+    <td><a href="https://github.com/nfzerox/VirtualIntelMacOnAppleSilicon">nfzerox/VirtualIntelMacOnAppleSilicon</a></td>
+    <td align="right"><a href="https://github.com/nfzerox/VirtualIntelMacOnAppleSilicon/pull/58" title="fix: don&#x27;t treat a recycled page table as shared">#58</a> <a href="https://github.com/nfzerox/VirtualIntelMacOnAppleSilicon/pull/59" title="perf: spin before sleeping on the translator lock">#59</a> </td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/pljson/pljson">pljson/pljson</a></td>
     <td align="right"><a href="https://github.com/pljson/pljson/pull/72" title="Fix for issue #69 (pljson_printer prints invalid number if very small)">#72</a> </td>
   </tr>
@@ -92,6 +96,14 @@
   <tr>
     <td><a href="https://github.com/blackboardsh/electrobun">blackboardsh/electrobun</a></td>
     <td align="right"><a href="https://github.com/blackboardsh/electrobun/pull/546" title="docs: add QoQa Compta and Crypto Tools to project list">#546</a> </td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/OrchardLinux/resize-apfs">OrchardLinux/resize-apfs</a></td>
+    <td align="right"><a href="https://github.com/OrchardLinux/resize-apfs/pull/29" title="fix: keep the disk legend and snapshot action on one line on iOS 12">#29</a> </td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/OrchardLinux/tools">OrchardLinux/tools</a></td>
+    <td align="right"><a href="https://github.com/OrchardLinux/tools/pull/48" title="fix(run): start through the --pongo file">#48</a> </td>
   </tr>
 </table>
 
