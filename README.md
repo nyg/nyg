@@ -2,7 +2,7 @@
 
 #### Featured
 
-- [**`PowerDarwin`**](https://github.com/nyg/PowerDarwin) <sup>1☆</sup> — *A bootable Darwin 9.8 for PowerPC Macs.*
+- [**`PowerDarwin`**](https://github.com/nyg/PowerDarwin) <sup>2☆</sup> — *A bootable Darwin 9.8 for PowerPC Macs.*
 - [**`wiktionary-to-kindle`**](https://github.com/nyg/wiktionary-to-kindle) <sup>50☆</sup> — *Builds Kindle dictionaries from Wiktionary, for any language pair. Desktop app and CLI.*
 - [**`jmxsh`**](https://github.com/nyg/jmxsh) — *Command-line shell for Java MBeans over JMX. Maintained successor to JMXTerm, on Homebrew and apt.*
 - [**`repo-rewind`**](https://github.com/nyg/repo-rewind) — *Rank your GitHub repositories by recent activity and travel back in time.*
@@ -104,6 +104,10 @@
   <tr>
     <td><a href="https://github.com/OrchardLinux/tools">OrchardLinux/tools</a></td>
     <td align="right"><a href="https://github.com/OrchardLinux/tools/pull/48" title="fix(run): start through the --pongo file">#48</a> </td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/OrchardLinux/orchard">OrchardLinux/orchard</a></td>
+    <td align="right"><a href="https://github.com/OrchardLinux/orchard/pull/357" title="fix(pongo): flush the USB FIFOs and stop EP0 properly on a bus reset">#357</a> </td>
   </tr>
 </table>
 
