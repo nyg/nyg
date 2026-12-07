@@ -26,7 +26,7 @@
 - [**`autoscout24-trends`**](https://github.com/nyg/autoscout24-trends) — *Track AutoScout24 listings over time to visualize price trends for specific car models.*
 - [**`qoqa-compta`**](https://github.com/nyg/qoqa-compta) <sup>1☆</sup> — *Spending dashboard for your qoqa.ch orders, synced with their invoices to a local database.*
 - [**`supercard-receipts`**](https://github.com/nyg/supercard-receipts) <sup>1☆</sup> — *Download your Coop Supercard digital till receipts from supercard.ch as PDFs, by date range*
-- [**`acv-genealogie-index`**](https://github.com/nyg/acv-genealogie-index) — *Index des registres d&#x27;état civil vaudois : quel registre et quel PDF consulter.*
+- [**`acv-genealogie-index`**](https://github.com/nyg/acv-genealogie-index) <sup>1☆</sup> — *Index des registres d&#x27;état civil vaudois : quel registre et quel PDF consulter.*
 - [**`climbmania-tracker`**](https://github.com/nyg/climbmania-tracker) <sup>1☆</sup> — *Track a bouldering athlete&#x27;s tops and zones across Climbmania events.*
 
 #### AI agents
@@ -58,8 +58,20 @@
     <td align="right"><a href="https://github.com/debba/gitdeck/pull/40" title="fix: keep footer at the bottom of the viewport on short pages">#40</a> <a href="https://github.com/debba/gitdeck/pull/41" title="fix: clearer Board errors for token problems">#41</a> <a href="https://github.com/debba/gitdeck/pull/42" title="feat: add board filter to the Issues page">#42</a> </td>
   </tr>
   <tr>
+    <td><a href="https://github.com/OrchardLinux/tools">OrchardLinux/tools</a></td>
+    <td align="right"><a href="https://github.com/OrchardLinux/tools/pull/48" title="fix(run): start through the --pongo file">#48</a> <a href="https://github.com/OrchardLinux/tools/pull/188" title="fix(update): allow published binaries up to 256 MiB">#188</a> <a href="https://github.com/OrchardLinux/tools/pull/189" title="perf(runtime): compress the embedded companion archive">#189</a> </td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/nfzerox/VirtualIntelMacOnAppleSilicon">nfzerox/VirtualIntelMacOnAppleSilicon</a></td>
     <td align="right"><a href="https://github.com/nfzerox/VirtualIntelMacOnAppleSilicon/pull/58" title="fix: don&#x27;t treat a recycled page table as shared">#58</a> <a href="https://github.com/nfzerox/VirtualIntelMacOnAppleSilicon/pull/59" title="perf: spin before sleeping on the translator lock">#59</a> </td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/OrchardLinux/orchard">OrchardLinux/orchard</a></td>
+    <td align="right"><a href="https://github.com/OrchardLinux/orchard/pull/357" title="fix(pongo): flush the USB FIFOs and stop EP0 properly on a bus reset">#357</a> <a href="https://github.com/OrchardLinux/orchard/pull/543" title="tests: give the D2365 probe fixture typed match data">#543</a> </td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/OrchardLinux/linux">OrchardLinux/linux</a></td>
+    <td align="right"><a href="https://github.com/OrchardLinux/linux/pull/125" title="backlight: apple_pmic_bl: Turn off the backlight on shutdown">#125</a> <a href="https://github.com/OrchardLinux/linux/pull/149" title="power: reset: apple-d2365-poweroff: Add the D2089">#149</a> </td>
   </tr>
   <tr>
     <td><a href="https://github.com/pljson/pljson">pljson/pljson</a></td>
@@ -102,12 +114,12 @@
     <td align="right"><a href="https://github.com/OrchardLinux/resize-apfs/pull/29" title="fix: keep the disk legend and snapshot action on one line on iOS 12">#29</a> </td>
   </tr>
   <tr>
-    <td><a href="https://github.com/OrchardLinux/tools">OrchardLinux/tools</a></td>
-    <td align="right"><a href="https://github.com/OrchardLinux/tools/pull/48" title="fix(run): start through the --pongo file">#48</a> </td>
+    <td><a href="https://github.com/saqibmahmood/macbookpro13-3-arch-linux-fixes">saqibmahmood/macbookpro13-3-arch-linux-fixes</a></td>
+    <td align="right"><a href="https://github.com/saqibmahmood/macbookpro13-3-arch-linux-fixes/pull/3" title="fix(touchbar): build apple-ibridge on kernel 7.3">#3</a> </td>
   </tr>
   <tr>
-    <td><a href="https://github.com/OrchardLinux/orchard">OrchardLinux/orchard</a></td>
-    <td align="right"><a href="https://github.com/OrchardLinux/orchard/pull/357" title="fix(pongo): flush the USB FIFOs and stop EP0 properly on a bus reset">#357</a> </td>
+    <td><a href="https://github.com/OrchardLinux/omarchy-a">OrchardLinux/omarchy-a</a></td>
+    <td align="right"><a href="https://github.com/OrchardLinux/omarchy-a/pull/314" title="fix(keyboard): find the running keyboard after an update replaced its binary">#314</a> </td>
   </tr>
 </table>
 
