@@ -2,7 +2,7 @@
 
 #### Featured
 
-- [**`PowerDarwin`**](https://github.com/nyg/PowerDarwin) <sup>2☆</sup> — *A bootable Darwin 9.8 for PowerPC Macs.*
+- [**`PowerDarwin`**](https://github.com/nyg/PowerDarwin) <sup>3☆</sup> — *A bootable Darwin 9.8 for PowerPC Macs.*
 - [**`wiktionary-to-kindle`**](https://github.com/nyg/wiktionary-to-kindle) <sup>50☆</sup> — *Builds Kindle dictionaries from Wiktionary, for any language pair. Desktop app and CLI.*
 - [**`jmxsh`**](https://github.com/nyg/jmxsh) — *Command-line shell for Java MBeans over JMX. Maintained successor to JMXTerm, on Homebrew and apt.*
 - [**`repo-rewind`**](https://github.com/nyg/repo-rewind) — *Rank your GitHub repositories by recent activity and travel back in time.*
@@ -18,14 +18,14 @@
 
 - Error: no repo found with information: saxo-dashboard
 - [**`crypto-tools`**](https://github.com/nyg/crypto-tools) <sup>2☆</sup> — *Desktop app for Kraken, Binance and Bybit: ledger, balances, staking and portfolios.*
-- [**`libdegiro`**](https://github.com/nyg/libdegiro) <sup>1☆</sup> — *TypeScript library that parses DEGIRO Account.csv exports, plus a browser-only account dashboard.*
+- [**`libdegiro`**](https://github.com/nyg/libdegiro) <sup>2☆</sup> — *TypeScript library that parses DEGIRO Account.csv exports, plus a browser-only account dashboard.*
 - [**`yield-borg`**](https://github.com/nyg/yield-borg) — *Historical charts of the yields available on the SwissBorg platform.*
 
 #### Made for Switzerland
 
 - [**`autoscout24-trends`**](https://github.com/nyg/autoscout24-trends) — *Track AutoScout24 listings over time to visualize price trends for specific car models.*
 - [**`qoqa-compta`**](https://github.com/nyg/qoqa-compta) <sup>1☆</sup> — *Spending dashboard for your qoqa.ch orders, synced with their invoices to a local database.*
-- [**`supercard-receipts`**](https://github.com/nyg/supercard-receipts) <sup>1☆</sup> — *Download your Coop Supercard digital till receipts from supercard.ch as PDFs, by date range*
+- [**`supercard-receipts`**](https://github.com/nyg/supercard-receipts) <sup>2☆</sup> — *Download your Coop Supercard digital till receipts from supercard.ch as PDFs, by date range*
 - [**`acv-genealogie-index`**](https://github.com/nyg/acv-genealogie-index) <sup>1☆</sup> — *Index des registres d&#x27;état civil vaudois : quel registre et quel PDF consulter.*
 - [**`climbmania-tracker`**](https://github.com/nyg/climbmania-tracker) <sup>1☆</sup> — *Track a bouldering athlete&#x27;s tops and zones across Climbmania events.*
 
@@ -46,6 +46,10 @@
     <td align="right"><a href="https://github.com/LeMyst/jmxterm/pull/143" title="Properly cast vm object">#143</a> <a href="https://github.com/LeMyst/jmxterm/pull/149" title="Clean POM file">#149</a> <a href="https://github.com/LeMyst/jmxterm/pull/156" title="Remove code for JDK 5 and 6">#156</a> <a href="https://github.com/LeMyst/jmxterm/pull/166" title="chore: clean up code">#166</a> <a href="https://github.com/LeMyst/jmxterm/pull/172" title="chore(deps): migrate to JUnit 6">#172</a> </td>
   </tr>
   <tr>
+    <td><a href="https://github.com/debba/gitdeck">debba/gitdeck</a></td>
+    <td align="right"><a href="https://github.com/debba/gitdeck/pull/40" title="fix: keep footer at the bottom of the viewport on short pages">#40</a> <a href="https://github.com/debba/gitdeck/pull/41" title="fix: clearer Board errors for token problems">#41</a> <a href="https://github.com/debba/gitdeck/pull/42" title="feat: add board filter to the Issues page">#42</a> <a href="https://github.com/debba/gitdeck/pull/61" title="chore: sync pnpm-lock.yaml with package.json">#61</a> <a href="https://github.com/debba/gitdeck/pull/62" title="feat: add Stars tab with a timeline of received stars">#62</a> </td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/jiaqi/jmxterm">jiaqi/jmxterm</a></td>
     <td align="right"><a href="https://github.com/jiaqi/jmxterm/pull/110" title="Fix for mvn site command">#110</a> <a href="https://github.com/jiaqi/jmxterm/pull/112" title="Fix tests for Java 17+">#112</a> <a href="https://github.com/jiaqi/jmxterm/pull/113" title="Avoid usage of jdk.jconsole module in Java 9+">#113</a> <a href="https://github.com/jiaqi/jmxterm/pull/129" title="Properly cast vm object">#129</a> </td>
   </tr>
@@ -54,24 +58,36 @@
     <td align="right"><a href="https://github.com/novitae/njsparser/pull/12" title="Keep parsing flight data when one row fails to decode or validate">#12</a> <a href="https://github.com/novitae/njsparser/pull/13" title="fix: resolve references and accept Turbopack chunk lists in &#x60;I&#x60; rows">#13</a> <a href="https://github.com/novitae/njsparser/pull/14" title="feat: read flight data rows by their tag and group stream rows">#14</a> <a href="https://github.com/novitae/njsparser/pull/15" title="feat: find values by key and resolve references to other rows">#15</a> </td>
   </tr>
   <tr>
-    <td><a href="https://github.com/debba/gitdeck">debba/gitdeck</a></td>
-    <td align="right"><a href="https://github.com/debba/gitdeck/pull/40" title="fix: keep footer at the bottom of the viewport on short pages">#40</a> <a href="https://github.com/debba/gitdeck/pull/41" title="fix: clearer Board errors for token problems">#41</a> <a href="https://github.com/debba/gitdeck/pull/42" title="feat: add board filter to the Issues page">#42</a> </td>
+    <td><a href="https://github.com/OrchardLinux/orchard">OrchardLinux/orchard</a></td>
+    <td align="right"><a href="https://github.com/OrchardLinux/orchard/pull/357" title="fix(pongo): flush the USB FIFOs and stop EP0 properly on a bus reset">#357</a> <a href="https://github.com/OrchardLinux/orchard/pull/543" title="tests: give the D2365 probe fixture typed match data">#543</a> <a href="https://github.com/OrchardLinux/orchard/pull/712" title="chore(devices): record nyg&#x27;s Omarchy A install on the iPhone SE (n69)">#712</a> <a href="https://github.com/OrchardLinux/orchard/pull/756" title="chore(devices): record iPhone SE (n69) feature tests on Omarchy A 0.5.0">#756</a> </td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/reG2-project/reG2">reG2-project/reG2</a></td>
+    <td align="right"><a href="https://github.com/reG2-project/reG2/pull/147" title="fix(macos): draw at Retina resolution and size full screen to the area under the notch">#147</a> <a href="https://github.com/reG2-project/reG2/pull/148" title="fix(port): stop the menus and a minimised game from using a whole core">#148</a> <a href="https://github.com/reG2-project/reG2/pull/167" title="docs(port): every option, its values, defaults and cost">#167</a> <a href="https://github.com/reG2-project/reG2/pull/169" title="feat(packaging): portable Linux package for aarch64">#169</a> </td>
   </tr>
   <tr>
     <td><a href="https://github.com/OrchardLinux/tools">OrchardLinux/tools</a></td>
     <td align="right"><a href="https://github.com/OrchardLinux/tools/pull/48" title="fix(run): start through the --pongo file">#48</a> <a href="https://github.com/OrchardLinux/tools/pull/188" title="fix(update): allow published binaries up to 256 MiB">#188</a> <a href="https://github.com/OrchardLinux/tools/pull/189" title="perf(runtime): compress the embedded companion archive">#189</a> </td>
   </tr>
   <tr>
+    <td><a href="https://github.com/PureDarwin/PureDarwin">PureDarwin/PureDarwin</a></td>
+    <td align="right"><a href="https://github.com/PureDarwin/PureDarwin/pull/249" title="PDDRMDevice, fbsdkpi, amdgpu: run amdgpu on Polaris GPUs such as the Radeon Pro 450">#249</a> <a href="https://github.com/PureDarwin/PureDarwin/pull/250" title="IO80211Family: silently drop frames that cannot be sent, as IOOutputQueue does, not as EPERM">#250</a> <a href="https://github.com/PureDarwin/PureDarwin/pull/252" title="IOGOPFramebuffer: a write-combined aperture and a half-size mode for Retina panels">#252</a> </td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/nfzerox/VirtualIntelMacOnAppleSilicon">nfzerox/VirtualIntelMacOnAppleSilicon</a></td>
     <td align="right"><a href="https://github.com/nfzerox/VirtualIntelMacOnAppleSilicon/pull/58" title="fix: don&#x27;t treat a recycled page table as shared">#58</a> <a href="https://github.com/nfzerox/VirtualIntelMacOnAppleSilicon/pull/59" title="perf: spin before sleeping on the translator lock">#59</a> </td>
   </tr>
   <tr>
-    <td><a href="https://github.com/OrchardLinux/orchard">OrchardLinux/orchard</a></td>
-    <td align="right"><a href="https://github.com/OrchardLinux/orchard/pull/357" title="fix(pongo): flush the USB FIFOs and stop EP0 properly on a bus reset">#357</a> <a href="https://github.com/OrchardLinux/orchard/pull/543" title="tests: give the D2365 probe fixture typed match data">#543</a> </td>
-  </tr>
-  <tr>
     <td><a href="https://github.com/OrchardLinux/linux">OrchardLinux/linux</a></td>
     <td align="right"><a href="https://github.com/OrchardLinux/linux/pull/125" title="backlight: apple_pmic_bl: Turn off the backlight on shutdown">#125</a> <a href="https://github.com/OrchardLinux/linux/pull/149" title="power: reset: apple-d2365-poweroff: Add the D2089">#149</a> </td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/OrchardLinux/omarchy-a">OrchardLinux/omarchy-a</a></td>
+    <td align="right"><a href="https://github.com/OrchardLinux/omarchy-a/pull/314" title="fix(keyboard): find the running keyboard after an update replaced its binary">#314</a> <a href="https://github.com/OrchardLinux/omarchy-a/pull/439" title="perf(shell): use a 1024x1024 Qt Quick atlas">#439</a> </td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/OrchardLinux/packages">OrchardLinux/packages</a></td>
+    <td align="right"><a href="https://github.com/OrchardLinux/packages/pull/87" title="ci: expand empty arrays so that bash 3.2 accepts them">#87</a> <a href="https://github.com/OrchardLinux/packages/pull/101" title="perf(wlroots0.20): discard the buffer before a texture that covers it">#101</a> </td>
   </tr>
   <tr>
     <td><a href="https://github.com/pljson/pljson">pljson/pljson</a></td>
@@ -118,8 +134,12 @@
     <td align="right"><a href="https://github.com/saqibmahmood/macbookpro13-3-arch-linux-fixes/pull/3" title="fix(touchbar): build apple-ibridge on kernel 7.3">#3</a> </td>
   </tr>
   <tr>
-    <td><a href="https://github.com/OrchardLinux/omarchy-a">OrchardLinux/omarchy-a</a></td>
-    <td align="right"><a href="https://github.com/OrchardLinux/omarchy-a/pull/314" title="fix(keyboard): find the running keyboard after an update replaced its binary">#314</a> </td>
+    <td><a href="https://github.com/PureDarwin/xnu-loader">PureDarwin/xnu-loader</a></td>
+    <td align="right"><a href="https://github.com/PureDarwin/xnu-loader/pull/6" title="fix: find the ext4 root on disks with 4K blocks">#6</a> </td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/OrchardLinux/mesa">OrchardLinux/mesa</a></td>
+    <td align="right"><a href="https://github.com/OrchardLinux/mesa/pull/143" title="zink: cap slab entries at 128 KiB on Apple PowerVR">#143</a> </td>
   </tr>
 </table>
 
