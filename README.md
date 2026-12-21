@@ -3,9 +3,9 @@
 #### Featured
 
 - [**`PowerDarwin`**](https://github.com/nyg/PowerDarwin) <sup>3☆</sup> — *A bootable Darwin 9.8 for PowerPC Macs.*
-- [**`wiktionary-to-kindle`**](https://github.com/nyg/wiktionary-to-kindle) <sup>50☆</sup> — *Builds Kindle dictionaries from Wiktionary, for any language pair. Desktop app and CLI.*
+- [**`wiktionary-to-kindle`**](https://github.com/nyg/wiktionary-to-kindle) <sup>51☆</sup> — *Builds Kindle dictionaries from Wiktionary, for any language pair. Desktop app and CLI.*
 - [**`jmxsh`**](https://github.com/nyg/jmxsh) — *Command-line shell for Java MBeans over JMX. Maintained successor to JMXTerm, on Homebrew and apt.*
-- [**`repo-rewind`**](https://github.com/nyg/repo-rewind) — *Rank your GitHub repositories by recent activity and travel back in time.*
+- [**`repo-rewind`**](https://github.com/nyg/repo-rewind) <sup>1☆</sup> — *Rank your GitHub repositories by recent activity and travel back in time.*
 - [**`stars-visualizer`**](https://github.com/nyg/stars-visualizer) — *Explore any GitHub user&#x27;s starred repositories as an animated cloud of topics*
 - [**`kraken-api-java`**](https://github.com/nyg/kraken-api-java) <sup>62☆</sup> — *Java client for the Kraken crypto exchange REST API, on Maven Central.*
 
@@ -62,16 +62,16 @@
     <td align="right"><a href="https://github.com/OrchardLinux/orchard/pull/357" title="fix(pongo): flush the USB FIFOs and stop EP0 properly on a bus reset">#357</a> <a href="https://github.com/OrchardLinux/orchard/pull/543" title="tests: give the D2365 probe fixture typed match data">#543</a> <a href="https://github.com/OrchardLinux/orchard/pull/712" title="chore(devices): record nyg&#x27;s Omarchy A install on the iPhone SE (n69)">#712</a> <a href="https://github.com/OrchardLinux/orchard/pull/756" title="chore(devices): record iPhone SE (n69) feature tests on Omarchy A 0.5.0">#756</a> </td>
   </tr>
   <tr>
+    <td><a href="https://github.com/PureDarwin/PureDarwin">PureDarwin/PureDarwin</a></td>
+    <td align="right"><a href="https://github.com/PureDarwin/PureDarwin/pull/249" title="PDDRMDevice, fbsdkpi, amdgpu: run amdgpu on Polaris GPUs such as the Radeon Pro 450">#249</a> <a href="https://github.com/PureDarwin/PureDarwin/pull/250" title="IO80211Family: silently drop frames that cannot be sent, as IOOutputQueue does, not as EPERM">#250</a> <a href="https://github.com/PureDarwin/PureDarwin/pull/252" title="IOGOPFramebuffer: a write-combined aperture and a half-size mode for Retina panels">#252</a> <a href="https://github.com/PureDarwin/PureDarwin/pull/268" title="neuswc, neuwld: no full-screen repaint on a pointer move, and GL compositing that survives mode changes">#268</a> </td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/reG2-project/reG2">reG2-project/reG2</a></td>
     <td align="right"><a href="https://github.com/reG2-project/reG2/pull/147" title="fix(macos): draw at Retina resolution and size full screen to the area under the notch">#147</a> <a href="https://github.com/reG2-project/reG2/pull/148" title="fix(port): stop the menus and a minimised game from using a whole core">#148</a> <a href="https://github.com/reG2-project/reG2/pull/167" title="docs(port): every option, its values, defaults and cost">#167</a> <a href="https://github.com/reG2-project/reG2/pull/169" title="feat(packaging): portable Linux package for aarch64">#169</a> </td>
   </tr>
   <tr>
     <td><a href="https://github.com/OrchardLinux/tools">OrchardLinux/tools</a></td>
     <td align="right"><a href="https://github.com/OrchardLinux/tools/pull/48" title="fix(run): start through the --pongo file">#48</a> <a href="https://github.com/OrchardLinux/tools/pull/188" title="fix(update): allow published binaries up to 256 MiB">#188</a> <a href="https://github.com/OrchardLinux/tools/pull/189" title="perf(runtime): compress the embedded companion archive">#189</a> </td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/PureDarwin/PureDarwin">PureDarwin/PureDarwin</a></td>
-    <td align="right"><a href="https://github.com/PureDarwin/PureDarwin/pull/249" title="PDDRMDevice, fbsdkpi, amdgpu: run amdgpu on Polaris GPUs such as the Radeon Pro 450">#249</a> <a href="https://github.com/PureDarwin/PureDarwin/pull/250" title="IO80211Family: silently drop frames that cannot be sent, as IOOutputQueue does, not as EPERM">#250</a> <a href="https://github.com/PureDarwin/PureDarwin/pull/252" title="IOGOPFramebuffer: a write-combined aperture and a half-size mode for Retina panels">#252</a> </td>
   </tr>
   <tr>
     <td><a href="https://github.com/nfzerox/VirtualIntelMacOnAppleSilicon">nfzerox/VirtualIntelMacOnAppleSilicon</a></td>
@@ -206,7 +206,7 @@
   </tr>
   <tr>
     <td><a href="https://github.com/nyg/wiktionary-to-kindle"><strong>wiktionary-to-kindle</strong></a> — Builds Kindle dictionaries from Wiktionary, for any language pair. Desktop app and CLI.</td>
-    <td align="right">50</td>
+    <td align="right">51</td>
     <td align="right">6</td>
     <td align="right">25</td>
   </tr>
