@@ -50,6 +50,10 @@
     <td align="right"><a href="https://github.com/debba/gitdeck/pull/40" title="fix: keep footer at the bottom of the viewport on short pages">#40</a> <a href="https://github.com/debba/gitdeck/pull/41" title="fix: clearer Board errors for token problems">#41</a> <a href="https://github.com/debba/gitdeck/pull/42" title="feat: add board filter to the Issues page">#42</a> <a href="https://github.com/debba/gitdeck/pull/61" title="chore: sync pnpm-lock.yaml with package.json">#61</a> <a href="https://github.com/debba/gitdeck/pull/62" title="feat: add Stars tab with a timeline of received stars">#62</a> </td>
   </tr>
   <tr>
+    <td><a href="https://github.com/PureDarwin/PureDarwin">PureDarwin/PureDarwin</a></td>
+    <td align="right"><a href="https://github.com/PureDarwin/PureDarwin/pull/249" title="PDDRMDevice, fbsdkpi, amdgpu: run amdgpu on Polaris GPUs such as the Radeon Pro 450">#249</a> <a href="https://github.com/PureDarwin/PureDarwin/pull/250" title="IO80211Family: silently drop frames that cannot be sent, as IOOutputQueue does, not as EPERM">#250</a> <a href="https://github.com/PureDarwin/PureDarwin/pull/252" title="IOGOPFramebuffer: a write-combined aperture and a half-size mode for Retina panels">#252</a> <a href="https://github.com/PureDarwin/PureDarwin/pull/268" title="neuswc, neuwld: no full-screen repaint on a pointer move, and GL compositing that survives mode changes">#268</a> <a href="https://github.com/PureDarwin/PureDarwin/pull/334" title="PDBroadcomFullMAC: Broadcom BCM43602 Wi-Fi of the MacBookPro13,3, on IO80211Family">#334</a> </td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/jiaqi/jmxterm">jiaqi/jmxterm</a></td>
     <td align="right"><a href="https://github.com/jiaqi/jmxterm/pull/110" title="Fix for mvn site command">#110</a> <a href="https://github.com/jiaqi/jmxterm/pull/112" title="Fix tests for Java 17+">#112</a> <a href="https://github.com/jiaqi/jmxterm/pull/113" title="Avoid usage of jdk.jconsole module in Java 9+">#113</a> <a href="https://github.com/jiaqi/jmxterm/pull/129" title="Properly cast vm object">#129</a> </td>
   </tr>
@@ -60,10 +64,6 @@
   <tr>
     <td><a href="https://github.com/OrchardLinux/orchard">OrchardLinux/orchard</a></td>
     <td align="right"><a href="https://github.com/OrchardLinux/orchard/pull/357" title="fix(pongo): flush the USB FIFOs and stop EP0 properly on a bus reset">#357</a> <a href="https://github.com/OrchardLinux/orchard/pull/543" title="tests: give the D2365 probe fixture typed match data">#543</a> <a href="https://github.com/OrchardLinux/orchard/pull/712" title="chore(devices): record nyg&#x27;s Omarchy A install on the iPhone SE (n69)">#712</a> <a href="https://github.com/OrchardLinux/orchard/pull/756" title="chore(devices): record iPhone SE (n69) feature tests on Omarchy A 0.5.0">#756</a> </td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/PureDarwin/PureDarwin">PureDarwin/PureDarwin</a></td>
-    <td align="right"><a href="https://github.com/PureDarwin/PureDarwin/pull/249" title="PDDRMDevice, fbsdkpi, amdgpu: run amdgpu on Polaris GPUs such as the Radeon Pro 450">#249</a> <a href="https://github.com/PureDarwin/PureDarwin/pull/250" title="IO80211Family: silently drop frames that cannot be sent, as IOOutputQueue does, not as EPERM">#250</a> <a href="https://github.com/PureDarwin/PureDarwin/pull/252" title="IOGOPFramebuffer: a write-combined aperture and a half-size mode for Retina panels">#252</a> <a href="https://github.com/PureDarwin/PureDarwin/pull/268" title="neuswc, neuwld: no full-screen repaint on a pointer move, and GL compositing that survives mode changes">#268</a> </td>
   </tr>
   <tr>
     <td><a href="https://github.com/reG2-project/reG2">reG2-project/reG2</a></td>

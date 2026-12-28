@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">nyg&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 223, Total Commits  : 3091, Total PRs: 1172, Total PRs Merged: 1127, Total Issues: 209, Total Discussions Started: 11, Total Discussions Answered: 2, Contributed to (last year): 24</desc>
+        <desc id="descId">Total Stars Earned: 223, Total Commits  : 3120, Total PRs: 1196, Total PRs Merged: 1151, Total Issues: 210, Total Discussions Started: 11, Total Discussions Answered: 2, Contributed to (last year): 24</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 26.66987920229666;
+        stroke-dashoffset: 26.570304820859704;
       }
     }
   
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged"
-      >1.1k</text>
+      >1.2k</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >209</text>
+      >210</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
