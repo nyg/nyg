@@ -3,7 +3,7 @@
 #### Featured
 
 - [**`PowerDarwin`**](https://github.com/nyg/PowerDarwin) <sup>3☆</sup> — *A bootable Darwin 9.8 for PowerPC Macs.*
-- [**`wiktionary-to-kindle`**](https://github.com/nyg/wiktionary-to-kindle) <sup>51☆</sup> — *Builds Kindle dictionaries from Wiktionary, for any language pair. Desktop app and CLI.*
+- [**`wiktionary-to-kindle`**](https://github.com/nyg/wiktionary-to-kindle) <sup>52☆</sup> — *Builds Kindle dictionaries from Wiktionary, for any language pair. Desktop app and CLI.*
 - [**`jmxsh`**](https://github.com/nyg/jmxsh) — *Command-line shell for Java MBeans over JMX. Maintained successor to JMXTerm, on Homebrew and apt.*
 - [**`repo-rewind`**](https://github.com/nyg/repo-rewind) <sup>1☆</sup> — *Rank your GitHub repositories by recent activity and travel back in time.*
 - [**`stars-visualizer`**](https://github.com/nyg/stars-visualizer) — *Explore any GitHub user&#x27;s starred repositories as an animated cloud of topics*
@@ -42,6 +42,10 @@
     <th align="right"><img width="300" height="1">Pull requests</th>
   </tr>
   <tr>
+    <td><a href="https://github.com/PureDarwin/PureDarwin">PureDarwin/PureDarwin</a></td>
+    <td align="right"><a href="https://github.com/PureDarwin/PureDarwin/pull/249" title="PDDRMDevice, fbsdkpi, amdgpu: run amdgpu on Polaris GPUs such as the Radeon Pro 450">#249</a> <a href="https://github.com/PureDarwin/PureDarwin/pull/250" title="IO80211Family: silently drop frames that cannot be sent, as IOOutputQueue does, not as EPERM">#250</a> <a href="https://github.com/PureDarwin/PureDarwin/pull/252" title="IOGOPFramebuffer: a write-combined aperture and a half-size mode for Retina panels">#252</a> <a href="https://github.com/PureDarwin/PureDarwin/pull/268" title="neuswc, neuwld: no full-screen repaint on a pointer move, and GL compositing that survives mode changes">#268</a> <a href="https://github.com/PureDarwin/PureDarwin/pull/334" title="PDBroadcomFullMAC: Broadcom BCM43602 Wi-Fi of the MacBookPro13,3, on IO80211Family">#334</a> <a href="https://github.com/PureDarwin/PureDarwin/pull/356" title="IO80211Family: the pci and bus_dma glue for openbsd drivers, out of PDQwx">#356</a> <a href="https://github.com/PureDarwin/PureDarwin/pull/360" title="IO80211Family: wire a buffer before IODMACommand walks it, which panics on one that is not">#360</a> <a href="https://github.com/PureDarwin/PureDarwin/pull/362" title="PDBwfm: Broadcom BCM43602 Wi-Fi, openbsd&#x27;s bwfm(4) on IO80211Family">#362</a> </td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/LeMyst/jmxterm">LeMyst/jmxterm</a></td>
     <td align="right"><a href="https://github.com/LeMyst/jmxterm/pull/143" title="Properly cast vm object">#143</a> <a href="https://github.com/LeMyst/jmxterm/pull/149" title="Clean POM file">#149</a> <a href="https://github.com/LeMyst/jmxterm/pull/156" title="Remove code for JDK 5 and 6">#156</a> <a href="https://github.com/LeMyst/jmxterm/pull/166" title="chore: clean up code">#166</a> <a href="https://github.com/LeMyst/jmxterm/pull/172" title="chore(deps): migrate to JUnit 6">#172</a> </td>
   </tr>
@@ -50,8 +54,8 @@
     <td align="right"><a href="https://github.com/debba/gitdeck/pull/40" title="fix: keep footer at the bottom of the viewport on short pages">#40</a> <a href="https://github.com/debba/gitdeck/pull/41" title="fix: clearer Board errors for token problems">#41</a> <a href="https://github.com/debba/gitdeck/pull/42" title="feat: add board filter to the Issues page">#42</a> <a href="https://github.com/debba/gitdeck/pull/61" title="chore: sync pnpm-lock.yaml with package.json">#61</a> <a href="https://github.com/debba/gitdeck/pull/62" title="feat: add Stars tab with a timeline of received stars">#62</a> </td>
   </tr>
   <tr>
-    <td><a href="https://github.com/PureDarwin/PureDarwin">PureDarwin/PureDarwin</a></td>
-    <td align="right"><a href="https://github.com/PureDarwin/PureDarwin/pull/249" title="PDDRMDevice, fbsdkpi, amdgpu: run amdgpu on Polaris GPUs such as the Radeon Pro 450">#249</a> <a href="https://github.com/PureDarwin/PureDarwin/pull/250" title="IO80211Family: silently drop frames that cannot be sent, as IOOutputQueue does, not as EPERM">#250</a> <a href="https://github.com/PureDarwin/PureDarwin/pull/252" title="IOGOPFramebuffer: a write-combined aperture and a half-size mode for Retina panels">#252</a> <a href="https://github.com/PureDarwin/PureDarwin/pull/268" title="neuswc, neuwld: no full-screen repaint on a pointer move, and GL compositing that survives mode changes">#268</a> <a href="https://github.com/PureDarwin/PureDarwin/pull/334" title="PDBroadcomFullMAC: Broadcom BCM43602 Wi-Fi of the MacBookPro13,3, on IO80211Family">#334</a> </td>
+    <td><a href="https://github.com/OrchardLinux/linux">OrchardLinux/linux</a></td>
+    <td align="right"><a href="https://github.com/OrchardLinux/linux/pull/125" title="backlight: apple_pmic_bl: Turn off the backlight on shutdown">#125</a> <a href="https://github.com/OrchardLinux/linux/pull/149" title="power: reset: apple-d2365-poweroff: Add the D2089">#149</a> <a href="https://github.com/OrchardLinux/linux/pull/727" title="ARM: sprd: support the Spreadtrum SC7730 and the Samsung Galaxy Tab A 7.0 (SM-T280)">#727</a> <a href="https://github.com/OrchardLinux/linux/pull/729" title="clk: sprd: add SC7730 clock, reset and power domain support">#729</a> <a href="https://github.com/OrchardLinux/linux/pull/769" title="mfd: sprd: add SC7730 ADI bus and SC2723 PMIC support">#769</a> </td>
   </tr>
   <tr>
     <td><a href="https://github.com/jiaqi/jmxterm">jiaqi/jmxterm</a></td>
@@ -76,10 +80,6 @@
   <tr>
     <td><a href="https://github.com/nfzerox/VirtualIntelMacOnAppleSilicon">nfzerox/VirtualIntelMacOnAppleSilicon</a></td>
     <td align="right"><a href="https://github.com/nfzerox/VirtualIntelMacOnAppleSilicon/pull/58" title="fix: don&#x27;t treat a recycled page table as shared">#58</a> <a href="https://github.com/nfzerox/VirtualIntelMacOnAppleSilicon/pull/59" title="perf: spin before sleeping on the translator lock">#59</a> </td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/OrchardLinux/linux">OrchardLinux/linux</a></td>
-    <td align="right"><a href="https://github.com/OrchardLinux/linux/pull/125" title="backlight: apple_pmic_bl: Turn off the backlight on shutdown">#125</a> <a href="https://github.com/OrchardLinux/linux/pull/149" title="power: reset: apple-d2365-poweroff: Add the D2089">#149</a> </td>
   </tr>
   <tr>
     <td><a href="https://github.com/OrchardLinux/omarchy-a">OrchardLinux/omarchy-a</a></td>
@@ -140,6 +140,14 @@
   <tr>
     <td><a href="https://github.com/OrchardLinux/mesa">OrchardLinux/mesa</a></td>
     <td align="right"><a href="https://github.com/OrchardLinux/mesa/pull/143" title="zink: cap slab entries at 128 KiB on Apple PowerVR">#143</a> </td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/lostb1t/Gelato">lostb1t/Gelato</a></td>
+    <td align="right"><a href="https://github.com/lostb1t/Gelato/pull/418" title="feat: play torrent streams through a streaming server">#418</a> </td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/macos-powerpc/powerpc-ports">macos-powerpc/powerpc-ports</a></td>
+    <td align="right"><a href="https://github.com/macos-powerpc/powerpc-ports/pull/390" title="mrustc: support 10.5">#390</a> </td>
   </tr>
 </table>
 
@@ -206,7 +214,7 @@
   </tr>
   <tr>
     <td><a href="https://github.com/nyg/wiktionary-to-kindle"><strong>wiktionary-to-kindle</strong></a> — Builds Kindle dictionaries from Wiktionary, for any language pair. Desktop app and CLI.</td>
-    <td align="right">51</td>
+    <td align="right">52</td>
     <td align="right">6</td>
     <td align="right">25</td>
   </tr>
