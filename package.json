@@ -17,14 +17,14 @@
       "url": "https://github.com/nyg/nyg/issues"
    },
    "dependencies": {
-      "@apollo/client": "4.3.8",
-      "graphql": "17.1.0",
+      "@apollo/client": "4.3.12",
+      "graphql": "17.2.0",
       "handlebars": "4.7.10"
    },
    "devDependencies": {
-      "@nyg/eslint-config": "github:nyg/eslint-config#v1.0.1",
+      "@nyg/eslint-config": "github:nyg/eslint-config#v1.1.0",
       "dotenv": "18.0.10",
-      "eslint": "10.16.0"
+      "eslint": "10.17.0"
    },
    "scripts": {
       "generate": "node src/index.js",
